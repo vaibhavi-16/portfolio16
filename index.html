@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaibhavi Kumari | Senior Full Stack Developer</title>
+<meta name="description" content="Vaibhavi Kumari – Senior Full Stack Developer. Python, FastAPI, React and Azure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5ede3;--bg2:#efe3d3;--ink:#2d2420;--mut:#7d6b5f;--acc:#b9644a;--sage:#8f9f80;--blush:#e9cbb9;--line:rgba(45,36,32,.12);--card:rgba(255,251,245,.62)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);background-attachment:fixed;color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:10px 6vw;backdrop-filter:blur(14px);background:rgba(245,237,227,.65);border-bottom:1px solid var(--line)}
+.logo{display:block;width:52px;height:52px}
+.logo canvas{width:100%;height:100%;display:block}
+nav div a{color:var(--mut);text-decoration:none;margin-left:26px;font-size:14px;transition:.2s}
+nav div a:hover{color:var(--acc)}
+main{position:relative;z-index:2}
+section{max-width:960px;margin:auto;padding:110px 6vw}
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:110px}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);margin-bottom:22px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(52px,9vw,112px);line-height:.98;letter-spacing:-.025em}
+h1 em{font-style:italic;color:var(--acc)}
+.role{margin-top:26px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(18px,2.2vw,26px);color:var(--mut);min-height:1.6em}
+.role::after{content:"|";color:var(--acc);margin-left:2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.sub{margin-top:20px;color:var(--mut);max-width:540px;font-size:16px}
+.pillars{margin-top:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);opacity:.85}.pillars i{margin:0 6px;font-style:normal;opacity:.5}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.btn{padding:12px 24px;border-radius:99px;font-size:14px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:rgba(255,251,245,.5);transition:.25s}
+.btn:hover{transform:translateY(-2px);border-color:var(--acc);color:var(--acc)}
+.btn.p{background:var(--ink);color:#f8f0e6;border-color:var(--ink)}
+.btn.p:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(30px,4.2vw,46px);letter-spacing:-.015em;margin-bottom:36px}
+h2 small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--acc);letter-spacing:.22em;margin-bottom:10px;font-weight:500;text-transform:uppercase}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;backdrop-filter:blur(10px);box-shadow:0 10px 40px rgba(120,80,50,.06)}
+.about{display:grid;grid-template-columns:1.6fr 1fr;gap:22px}
+.about p{color:var(--mut);font-size:17px}
+.stats{display:grid;gap:14px}
+.stat b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:38px;color:var(--acc);line-height:1.1}
+.stat span{color:var(--mut);font-size:14px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.skills h3{font-size:12px;color:var(--acc);letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;padding:4px 12px;border-radius:99px;background:rgba(143,159,128,.18);color:#4f5b44}
+.tl{padding-left:28px;border-left:1px solid var(--line);position:relative;margin-bottom:40px}
+.tl::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.tl h3{font-family:Fraunces,serif;font-weight:500;font-size:22px}
+.tl .meta{color:var(--mut);font-size:14px;margin:2px 0 16px}
+.tl ul,.proj ul{list-style:none;display:grid;gap:10px}
+.tl li,.proj li{color:var(--mut);font-size:15px;padding-left:18px;position:relative}
+.tl li::before,.proj li::before{content:"–";position:absolute;left:0;color:var(--acc)}
+.tl li b{color:var(--ink);font-weight:600}
+.proj h3{font-family:Fraunces,serif;font-weight:500;font-size:24px;margin-bottom:4px}
+.proj .chips{margin:16px 0}
+.contact{text-align:center}
+.contact p{color:var(--mut);max-width:480px;margin:0 auto}
+.contact .btns{justify-content:center}
+footer{position:relative;z-index:2;text-align:center;padding:40px;color:var(--mut);font-size:13px}
+.reveal{opacity:0;transform:translateY(28px);transition:1.1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+::selection{background:var(--blush);color:var(--ink)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#d9c3ae;border-radius:9px;border:3px solid var(--bg)}
+/* ambient colour wash + film grain */
+.wash{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.wash i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.wash i:nth-child(1){width:46vw;height:46vw;background:#f3c9b3;top:-12vw;right:-8vw}
+.wash i:nth-child(2){width:40vw;height:40vw;background:#cfdcc0;bottom:-14vw;left:-10vw;animation-delay:-8s}
+.wash i:nth-child(3){width:28vw;height:28vw;background:#f6dfc6;top:40vh;left:35vw;opacity:.4;animation-delay:-14s}
+@keyframes drift{to{transform:translate(4vw,3vw) scale(1.1)}}
+.grain{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* hero entrance */
+#hero>*{opacity:0;transform:translateY(22px);animation:up 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+#hero>*:nth-child(1){animation-delay:.1s}#hero>*:nth-child(2){animation-delay:.25s}#hero>*:nth-child(3){animation-delay:.45s}#hero>*:nth-child(4){animation-delay:.6s}#hero>*:nth-child(5){animation-delay:.72s}#hero>*:nth-child(6){animation-delay:.85s}#hero>*:nth-child(7){animation-delay:.95s}
+@keyframes up{to{opacity:1;transform:none}}
+.eyebrow{display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:38px;height:1px;background:var(--acc)}
+.scrollhint{position:absolute;left:6vw;bottom:34px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);display:flex;align-items:center;gap:12px}
+.scrollhint::after{content:"";width:1px;height:38px;background:linear-gradient(var(--acc),transparent);animation:sc 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes sc{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+#hero{position:relative}
+/* marquee */
+.marquee{position:relative;z-index:2;overflow:hidden;border-block:1px solid var(--line);padding:18px 0;background:rgba(255,251,245,.35);backdrop-filter:blur(6px)}
+.marquee div{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:22px;color:var(--mut)}
+.marquee span::after{content:"✦";color:var(--acc);margin-left:48px;font-style:normal;font-size:13px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* softer, livelier cards */
+.card{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,border-color .5s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 60px rgba(150,95,60,.13);border-color:rgba(185,100,74,.3)}
+.chips span{transition:.25s}.chips span:hover{background:var(--blush);color:#7a3d29}
+h2 small::before{content:attr(data-n);margin-right:12px;color:var(--mut);font-family:Fraunces,serif;font-style:italic;letter-spacing:0;font-size:15px}
+.tl::before{box-shadow:0 0 0 6px rgba(185,100,74,.16)}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav div a:nth-child(n+4){display:none}}
+</style>
+</head>
+<body>
+<div class="wash"><i></i><i></i><i></i></div>
+<canvas id="bg"></canvas>
+<div class="grain"></div>
+<nav>
+  <a class="logo" href="#hero" aria-label="Vaibhavi Kumari – home"><canvas id="logo" width="144" height="144"></canvas></a>
+  <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#project">Project</a><a href="#contact">Contact</a></div>
+</nav>
+
+<main>
+<section id="hero">
+  <div class="eyebrow">Senior Full Stack Developer</div>
+  <h1>Vaibhavi<br><em>Kumari</em></h1>
+  <div class="role" id="role"></div>
+  <p class="sub">Five years of designing and shipping scalable web platforms, from APIs and data to polished interfaces and cloud, across industries. Lately, I'm exploring AI agents and LLM systems.</p>
+  <p class="pillars">Backend &amp; APIs <i>·</i> Frontend <i>·</i> Cloud &amp; DevOps <i>·</i> AI agents</p>
+  <div class="btns">
+    <a class="btn p" href="Vaibhavi_Kumari_Resume.pdf" download="Vaibhavi_Kumari_Resume.pdf">Download Resume</a>
+    <a class="btn" href="mailto:tandon16vaibhavi@gmail.com">Email</a>
+    <a class="btn" href="https://linkedin.com/in/vaibhavi-kumari-8a64741b6" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/vaibhavi-16" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="scrollhint">Scroll</div>
+</section>
+<div class="marquee" aria-hidden="true"><div><span>Python</span><span>FastAPI</span><span>React.js</span><span>Vue.js</span><span>Django</span><span>Microservices</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Redis</span><span>Celery</span><span>PostgreSQL</span><span>RAG</span><span>LangGraph</span><span>MCP</span><span>Python</span><span>FastAPI</span><span>React.js</span><span>Vue.js</span><span>Django</span><span>Microservices</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Redis</span><span>Celery</span><span>PostgreSQL</span><span>RAG</span><span>LangGraph</span><span>MCP</span></div></div>
+
+<section id="about" class="reveal">
+  <h2><small data-n="01">About</small>Architecture to production.</h2>
+  <div class="about">
+    <div class="card"><p>Senior Full Stack Developer with 5 years of experience building and scaling enterprise web applications in retail and fintech with Python (Django, FastAPI), React.js, Vue.js, SQL and Microsoft Azure. I led end-to-end delivery of an enterprise pricing intelligence platform, from architecture to production. Strong in REST APIs, microservices, asynchronous processing, database design and performance optimization.</p></div>
+    <div class="stats">
+      <div class="card stat"><b>5+</b><span>Years of experience</span></div>
+      <div class="card stat"><b>80%</b><span>Performance gain via caching &amp; async</span></div>
+      <div class="card stat"><b>25+</b><span>Technical interviews conducted</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2><small data-n="02">Skills</small>Technical stack</h2>
+  <div class="skills">
+    <div class="card"><h3>Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span></div></div>
+    <div class="card"><h3>Backend</h3><div class="chips"><span>Django (DRF, ORM)</span><span>FastAPI</span><span>Flask</span><span>RESTful APIs</span><span>Microservices</span></div></div>
+    <div class="card"><h3>Frontend</h3><div class="chips"><span>React.js</span><span>Vue.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span></div></div>
+    <div class="card"><h3>Databases</h3><div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>Database Design</span><span>Query Optimization</span></div></div>
+    <div class="card"><h3>Cloud &amp; DevOps</h3><div class="chips"><span>Microsoft Azure</span><span>Docker</span><span>Kubernetes</span><span>Nginx</span><span>CI/CD Pipelines</span></div></div>
+    <div class="card"><h3>Distributed Systems</h3><div class="chips"><span>Redis</span><span>Celery</span><span>Async Processing</span><span>Background Jobs</span><span>Caching</span></div></div>
+    <div class="card"><h3>AI &amp; LLM</h3><div class="chips"><span>LangGraph</span><span>RAG</span><span>Tool Calling</span><span>Hybrid Search</span><span>MCP</span></div></div>
+    <div class="card"><h3>Software Engineering</h3><div class="chips"><span>System Design</span><span>HLD</span><span>LLD</span><span>Backend Architecture</span><span>REST API Design</span><span>OOP</span><span>SOLID</span><span>Design Patterns</span><span>Performance Optimization</span><span>Multithreading</span><span>Scalable Architecture</span></div></div>
+    <div class="card"><h3>Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>PyTest</span><span>Jira</span><span>Agile</span></div></div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h2><small data-n="03">Experience</small>Where I've worked</h2>
+  <div class="tl">
+    <h3>Senior Application Developer (Assistant Manager)</h3>
+    <div class="meta">Landmark Group – CSI · Nov 2024 – Present · Bangalore, India</div>
+    <ul>
+      <li>Architected, designed and developed enterprise-grade web applications using <b>Python, Java, React.js, Vue.js, REST APIs and microservices</b>, supporting multiple business units with a focus on scalability, security, performance and maintainability.</li>
+      <li>Designed <b>HLD and LLD</b> documents for scalable backend services, defined RESTful API contracts, and built modular microservice-based architectures across backend and frontend.</li>
+      <li>Led end-to-end development of <b>PriceScope</b>, an enterprise pricing intelligence platform for competitor price monitoring, dynamic pricing strategies and real-time business analytics (React.js, Vue.js, Python, FastAPI, REST APIs).</li>
+      <li>Built high-performance asynchronous services with <b>FastAPI, Python, Redis and Celery</b>, improving performance by <b>80%</b> through caching, background processing, SQL query optimization and efficient API design.</li>
+      <li>Developed responsive frontends in <b>React.js and Vue.js</b> with reusable components, state management and API integrations.</li>
+      <li>Worked with <b>Java-based services</b> and REST APIs for application integration and backend functionality.</li>
+      <li>Containerized apps with <b>Docker</b>, orchestrated deployments with <b>Kubernetes</b>, and automated cloud-native deployments through <b>Microsoft Azure CI/CD pipelines</b>.</li>
+      <li>Optimized relational database architecture through schema design, indexing and SQL query optimization, improving stability and response time.</li>
+      <li>Engineered the <b>Margin Forecasting Platform</b> for revenue forecasting, budgeting and financial planning, with scalable backend services and interactive React.js and Vue.js interfaces.</li>
+      <li>Owned end-to-end delivery of business-critical applications: solution design, development, integration, production deployment, post-release support and continuous improvement.</li>
+      <li>Conducted <b>25+ technical interviews</b> and mentored junior engineers through code reviews, guidance and knowledge-sharing sessions.</li>
+    </ul>
+  </div>
+  <div class="tl">
+    <h3>Software Engineer</h3>
+    <div class="meta">A Plus Topper · Jan 2022 – Nov 2024</div>
+    <ul>
+      <li>Developed backend services for a real-time <b>algorithmic trading platform</b> serving thousands of active users, using Python, Java, Django, REST APIs and MySQL.</li>
+      <li>Designed optimized database schemas, REST APIs and workflows for low-latency trading and high-volume financial data processing.</li>
+      <li>Integrated <b>Redis caching and Celery</b> asynchronous processing to improve request throughput.</li>
+      <li>Built automated data pipelines for real-time financial analytics and reporting; integrated Java-based services through REST APIs.</li>
+      <li>Managed cloud deployments, CI/CD release pipelines and production environments for reliable, secure releases.</li>
+      <li>Worked with cross-functional teams to deliver client-facing financial applications that supported data-driven investment decisions.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="project" class="reveal">
+  <h2><small data-n="04">Personal project</small>Something I built</h2>
+  <div class="card proj">
+    <h3>AgentDesk: Multi-Company AI Support Agent Platform</h3>
+    <div class="chips"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>React.js</span><span>PostgreSQL</span><span>Redis</span><span>MCP</span><span>Docker Compose</span></div>
+    <ul>
+      <li>Built a platform with a tool-calling agent that searches documents, checks orders and hands off to a person.</li>
+      <li>Implemented <b style="color:var(--ink)">RAG</b> with hybrid keyword and semantic search, with source citations.</li>
+      <li>Added human-in-the-loop approval for refunds, role-based access, per-company data isolation, rate limiting and prompt-injection screening.</li>
+      <li>Set up tracing of latency, tokens and cost, an evaluation gate in GitHub Actions, a read-only MCP server and Docker Compose deployment.</li>
+    </ul>
+    <div class="btns"><a class="btn" href="https://github.com/vaibhavi-16/agentdesk" target="_blank" rel="noopener">View on GitHub</a></div>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <h2><small data-n="05">Education</small>Education</h2>
+  <div class="card">
+    <h3 style="font-family:Fraunces,serif;font-weight:500;font-size:22px">Bachelor of Technology in Computer Science</h3>
+    <div style="color:var(--mut)">Biju Patnaik University of Technology, Rourkela · Odisha, India · Aug 2018 – May 2022</div>
+  </div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <h2><small data-n="06">Contact</small>Let's build something together.</h2>
+  <p>Open to senior full stack roles. Reach out any time.</p>
+  <div class="btns">
+    <a class="btn p" href="Vaibhavi_Kumari_Resume.pdf" download="Vaibhavi_Kumari_Resume.pdf">Download Resume</a>
+    <a class="btn" href="mailto:tandon16vaibhavi@gmail.com">tandon16vaibhavi@gmail.com</a>
+    <a class="btn" href="tel:+916205451214">+91 6205451214</a>
+    <a class="btn" href="https://linkedin.com/in/vaibhavi-kumari-8a64741b6" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/vaibhavi-16" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+</main>
+<footer>© 2026 Vaibhavi Kumari · Bangalore, India</footer>
+
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+
+/* soft clay palette */
+const CREAM=0xfff4e8, TERRA=0xc9735a, SAGE=0xa7b996, BROWN=0x3a2d27, BLUSH=0xf0b8a0, MINT=0xbfe3d0, LAV=0xd4c6f0, PEACH=0xf8d2b8;
+
+function lights(s){
+  s.add(new THREE.HemisphereLight(0xfff2e0,0xd9bfa8,1.25));
+  const d=new THREE.DirectionalLight(0xffe2c4,2.4);d.position.set(-4,6,6);s.add(d);
+}
+const clay=(c)=>new THREE.MeshStandardMaterial({color:c,metalness:.05,roughness:.6});
+const soft=(c)=>new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:.7,roughness:.5});
+const add=(p,geo,m,x=0,y=0,z=0,s=[1,1,1])=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);o.scale.set(...s);p.add(o);return o};
+
+/* ---------- background: a few gentle floating friends ---------- */
+const canvas=document.getElementById('bg');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(50,1,.1,100);camera.position.set(0,0,12);
+lights(scene);
+
+const PINK=0xf5a9a0;
+function face(head,z,eyeY,eyeX,eyeCol,eyeScale,cheekX,cheekY,cheekZ,smileY,smileZ){
+  // big glossy eyes with highlights, rosy cheeks, tiny smile
+  [-1,1].forEach(k=>{
+    add(head,new THREE.SphereGeometry(.17,24,18),eyeCol,k*eyeX,eyeY,z,eyeScale);
+    add(head,new THREE.SphereGeometry(.055,12,10),soft(0xffffff),k*eyeX+.05,eyeY+.07,z+.07);
+    add(head,new THREE.SphereGeometry(.025,12,10),soft(0xffffff),k*eyeX-.04,eyeY-.05,z+.08);
+    add(head,new THREE.SphereGeometry(.12,16,12),new THREE.MeshStandardMaterial({color:PINK,roughness:.9,transparent:true,opacity:.75}),k*cheekX,cheekY,cheekZ,[1,.6,.25]);
+  });
+  const sm=add(head,new THREE.TorusGeometry(.075,.016,8,20,Math.PI),clay(BROWN),0,smileY,smileZ);sm.rotation.z=Math.PI;
+}
+function makeBot(c){
+  const g=new THREE.Group(),shell=clay(CREAM),dark=clay(0x4a3a33);
+  const head=new THREE.Group();head.position.y=.4;g.add(head);
+  add(head,new THREE.SphereGeometry(.62,32,24),shell,0,0,0,[1.15,.98,1]);
+  add(head,new THREE.SphereGeometry(.4,24,18),dark,0,-.02,.5,[1.35,.95,.3]);            // face screen
+  face(head,.62,.02,.2,soft(0xffd9c9),[.6,.75,.35],.42,-.12,.6,-.1,.65);
+  add(head,new THREE.CylinderGeometry(.02,.02,.32),shell,0,.72,0);add(head,new THREE.SphereGeometry(.09),soft(c||TERRA),0,.92,0);
+  add(g,new THREE.SphereGeometry(.34,24,18),shell,0,-.42,0,[1,1.05,.9]);                 // round tummy
+  add(g,new THREE.SphereGeometry(.07,12,10),soft(BLUSH),0,-.4,.3);
+  const aL=add(g,new THREE.SphereGeometry(.11,16,12),shell,-.42,-.38,0,[1,1.4,1]),aR=add(g,new THREE.SphereGeometry(.11,16,12),shell,.42,-.38,0,[1,1.4,1]);
+  add(g,new THREE.SphereGeometry(.14,16,12),soft(BLUSH),0,-.85,0,[1.2,.6,1.2]);            // soft hover glow
+  g.userData={aL,aR};return g;
+}
+function makeAlien(c){
+  const g=new THREE.Group(),skin=clay(c||MINT);
+  const head=new THREE.Group();head.position.y=.4;g.add(head);
+  add(head,new THREE.SphereGeometry(.7,32,24),skin,0,0,0,[1.12,1,1]);
+  face(head,.6,.08,.27,clay(0x2b211d),[1,1.2,.55],.5,-.14,.52,-.12,.69);
+  add(head,new THREE.CylinderGeometry(.018,.018,.34),skin,0,.78,0);add(head,new THREE.SphereGeometry(.1),soft(PINK),0,1.0,0);
+  [-1,1].forEach(k=>{add(head,new THREE.SphereGeometry(.12,16,12),skin,k*.78,.08,0,[.6,1.1,.8])}); // little ears
+  add(g,new THREE.SphereGeometry(.3,24,18),skin,0,-.5,0,[1,1.1,.9]);                      // round body
+  const aL=add(g,new THREE.SphereGeometry(.1,16,12),skin,-.36,-.42,0,[1,1.4,1]),aR=add(g,new THREE.SphereGeometry(.1,16,12),skin,.36,-.42,0,[1,1.4,1]);
+  const ring=add(g,new THREE.TorusGeometry(.42,.04,12,40),soft(BLUSH),0,-.85,0);ring.rotation.x=Math.PI/2;
+  g.userData={aL,aR,ring};return g;
+}
+
+
+/* little planet with a face */
+function makePlanet(c,ring,spots){
+  const g=new THREE.Group(),skin=clay(c);
+  add(g,new THREE.SphereGeometry(.6,32,24),skin,0,0,0);
+  const shade=clay(new THREE.Color(c).multiplyScalar(.9).getHex());
+  (spots||[]).forEach(([x,y,z,r])=>{const n=new THREE.Vector3(x,y,z).normalize();const sp=add(g,new THREE.SphereGeometry(r,16,12),shade,n.x*.58,n.y*.58,n.z*.58,[1,1,.35]);sp.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),n)});
+  face(g,.5,.06,.2,clay(0x3a2d27),[1,1.2,.55],.36,-.1,.45,-.12,.58);
+  if(ring){const r=add(g,new THREE.TorusGeometry(.95,.05,12,60),clay(0xf6e3cf),0,0,0,[1,1,.35]);r.rotation.x=1.15;r.rotation.y=.25}
+  g.userData.tick=(t,ph)=>{g.rotation.z=Math.sin(t*.5+ph)*.12};
+  return g;
+}
+
+/* ---------- the dreamy space scene ---------- */
+const V=THREE.Vector3, TAU=Math.PI*2;
+const anchors=[];
+function worldPos(nx,ny,z){const hh=Math.tan(THREE.MathUtils.degToRad(camera.fov/2))*(12-z);return [(nx*2-1)*hh*camera.aspect,-(ny*2-1)*hh]}
+function anchor(o,nx,ny,z,scale,extra={}){o.scale.setScalar(scale);scene.add(o);Object.assign(o.userData,{n:[nx,ny],z,ph:anchors.length*1.7,spd:.15},extra);anchors.push(o);return o}
+const pearl=(c=0xf8f0e4)=>new THREE.MeshStandardMaterial({color:c,roughness:.92,metalness:0});
+
+/* glow texture */
+function glowTex(inner,outer){const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
+  const g=x.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,inner);g.addColorStop(.45,outer);g.addColorStop(1,'rgba(255,255,255,0)');
+  x.fillStyle=g;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c)}
+const haloTex=glowTex('rgba(247,205,243,.95)','rgba(232,190,240,.38)');
+
+/* moon with craters */
+const satin=c=>new THREE.MeshPhysicalMaterial({color:c,roughness:.5,metalness:0,sheen:1,sheenRoughness:.35,sheenColor:new THREE.Color(0xffd3f5),clearcoat:.4,clearcoatRoughness:.45});
+function makeMoon(sleepy,satiny){
+  const g=new THREE.Group();
+  add(g,new THREE.SphereGeometry(1,48,32),satiny?satin(0xe6b8ec):pearl(),0,0,0);
+  const crater=satiny?satin(0xcf9ddc):pearl(0xe7d8c3);
+  [[-.55,.55,.6,.2],[.6,.45,.5,.14],[.1,-.7,.65,.18],[-.75,-.25,.55,.12],[.75,-.35,.5,.1],[0,.82,.3,.1]].forEach(([x,y,z,r])=>{
+    const n=new V(x,y,z).normalize();const m=add(g,new THREE.SphereGeometry(r,20,12),crater,n.x*.985,n.y*.985,n.z*.985,[1,1,.22]);
+    m.quaternion.setFromUnitVectors(new V(0,0,1),n)});
+  if(sleepy){
+    const dark=clay(0x6b574d);
+    [-1,1].forEach(k=>{
+      const e=add(g,new THREE.TorusGeometry(.11,.022,8,18,Math.PI),dark,k*.32,.1,.95);          // happy closed eyes
+      add(g,new THREE.SphereGeometry(.13,16,12),new THREE.MeshStandardMaterial({color:PINK,roughness:.9,transparent:true,opacity:.7}),k*.55,-.1,.82,[1,.6,.25]);
+    });
+    const sm=add(g,new THREE.TorusGeometry(.09,.02,8,18,Math.PI),dark,0,-.1,.99);sm.rotation.z=Math.PI;
+  }
+  return g;
+}
+/* wispy cloud */
+function makeCloud(){
+  const g=new THREE.Group(),m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,transparent:true,opacity:.8,emissive:0xfff3e4,emissiveIntensity:.35});
+  [[0,0,.55],[.6,-.08,.42],[-.6,-.1,.4],[1.1,-.2,.3],[-1.05,-.22,.28],[.2,.28,.4]].forEach(([x,y,r])=>add(g,new THREE.SphereGeometry(r,20,14),m,x,y,0,[1.2,.8,.8]));
+  return g;
+}
+/* wind ribbon */
+function makeWind(len,amp,col){
+  const pts=[];for(let i=0;i<=14;i++){const x=i*len/14;pts.push(new V(x,Math.sin(i*.75)*amp+Math.cos(i*.4)*amp*.5,0))}
+  const k=pts.length-1;pts.push(new V(pts[k].x+.45,pts[k].y+.35,0),new V(pts[k].x+.6,pts[k].y+.6,0),new V(pts[k].x+.4,pts[k].y+.75,0)); // little curl
+  const tube=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),120,.014,6,false),new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:.55}));
+  const g=new THREE.Group();g.add(tube);tube.position.x=-len/2;return g;
+}
+
+/* 1 · hero moon in the empty space beside the name, with a soft halo */
+const moon=anchor(makeMoon(true,true),.80,.38,-3,1.5,{kind:'moon'});
+const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:haloTex,transparent:true,depthWrite:false,fog:false,opacity:.9}));
+halo.scale.set(7.5,7.5,1);halo.position.z=-1;moon.add(halo);halo.scale.multiplyScalar(1/1.5*1.5);
+const orbit=new THREE.Mesh(new THREE.TorusGeometry(1.75,.012,6,90),new THREE.MeshBasicMaterial({color:0xcf9de0,transparent:true,opacity:.6}));
+orbit.rotation.x=1.25;orbit.rotation.y=.2;moon.add(orbit);
+const spark=new THREE.Mesh(new THREE.SphereGeometry(.06,12,10),new THREE.MeshBasicMaterial({color:0xd98cf0,fog:false}));moon.add(spark);
+
+/* 2 · a few quiet companions */
+anchor(makeMoon(true,false),.07,.27,-6,.55,{kind:'moon2'});
+anchor(makeBot(0xf3b7a6),.665,.67,0,.58,{kind:'bot'});
+anchor(makeAlien(0xcfe9dc),.085,.80,-1,.55,{kind:'alien'});
+anchor(makePlanet(0xf8dcc4,true,[[.3,.35,.5,.09]]),.95,.9,-6,.45,{kind:'planet'});
+
+/* 3 · clouds and wind drifting through */
+[[.2,.20,-6,.9,.012],[.7,.52,-8,1.2,.009],[.45,.9,-7,1.0,.01]].forEach(([nx,ny,z,sc,sp])=>anchor(makeCloud(),nx,ny,z,sc,{kind:'cloud',spd:sp}));
+[[.3,.27,-4,.0055,0xe6c79b],[.6,.45,-5,.0075,0xefd7b8],[.1,.74,-4,.0065,0xe6c79b],[.8,.86,-5,.005,0xefd7b8]].forEach(([nx,ny,z,sp,col],i)=>
+  anchor(makeWind(5+i,.22,col),nx,ny,z,1,{kind:'wind',spd:sp}));
+
+/* 4 · golden stars */
+const SN=70,sp2=new Float32Array(SN*3);
+for(let i=0;i<SN;i++){sp2[i*3]=(Math.random()-.5)*34;sp2[i*3+1]=(Math.random()-.5)*20;sp2[i*3+2]=-10-Math.random()*4}
+const sg2=new THREE.BufferGeometry();sg2.setAttribute('position',new THREE.BufferAttribute(sp2,3));
+const sMat=new THREE.PointsMaterial({color:0xe0b66f,size:.12,transparent:true,opacity:.8,fog:false});
+scene.add(new THREE.Points(sg2,sMat));
+
+const mouse={x:0,y:0};
+addEventListener('pointermove',e=>{mouse.x=e.clientX/innerWidth*2-1;mouse.y=e.clientY/innerHeight*2-1});
+function resize(){renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+  const narrow=innerWidth<820;anchors.forEach(o=>{if(['bot','moon','moon2'].includes(o.userData.kind))o.visible=!narrow||o.userData.kind==='moon2'})}
+addEventListener('resize',resize);resize();
+
+/* past the hero, the whole scene stays but softens into a blurred backdrop */
+function softenScene(){const k=Math.min(scrollY/(innerHeight*.7),1);canvas.style.filter=k<.02?'none':`blur(${(k*7).toFixed(1)}px)`;canvas.style.opacity=(1-k*.4).toFixed(2)}
+addEventListener('scroll',softenScene,{passive:true});softenScene();
+
+const clock=new THREE.Clock();
+(function loop(){
+  const t=clock.getElapsedTime(), sy=scrollY;
+  anchors.forEach(o=>{
+    const u=o.userData,a=t*u.spd+u.ph;
+    let nx=u.n[0],ny=u.n[1];
+    if(u.kind==='cloud'||u.kind==='wind'){nx=((nx+t*u.spd)%1.5+1.5)%1.5-.25}   // drift across and wrap
+    let [x,y]=worldPos(nx,ny,u.z);
+    y+=Math.sin(t*.8+u.ph)*.18 + sy*.0003*(u.z+14);
+    o.position.set(x,y,u.z);
+    if(u.kind==='moon'){o.rotation.y=Math.sin(t*.3)*.25+mouse.x*.15;o.rotation.z=Math.sin(t*.25)*.05;
+      orbit.rotation.z=t*.15;spark.position.set(Math.cos(t*.7)*1.75,Math.sin(t*.7)*.5*Math.cos(1.25)*0+Math.sin(t*.7)*1.75*Math.sin(1.25)*.2,Math.sin(t*.7)*1.75*.9);
+      halo.material.opacity=.8+Math.sin(t*.9)*.1}
+    else if(u.kind==='moon2'){o.rotation.y=Math.sin(t*.35+u.ph)*.3;o.rotation.z=-.15+Math.sin(t*.3)*.05}
+    else if(u.kind==='wind'){o.rotation.z=Math.sin(t*.4+u.ph)*.05;o.scale.y=1+Math.sin(t*.9+u.ph)*.18}
+    else if(u.kind==='cloud'){o.position.y+=Math.sin(t*.4+u.ph)*.1}
+    else {
+      o.rotation.y=Math.sin(a*2)*.4+mouse.x*.25;o.rotation.z=Math.cos(a*2)*.07;
+      if(u.aL){u.aL.rotation.z=.5+Math.sin(t*1.8+u.ph)*.12;u.aR.rotation.z=-.5-Math.sin(t*1.8+u.ph)*.12}
+      if(u.tick)u.tick(t,u.ph);
+    }
+  });
+  sMat.opacity=.55+Math.sin(t*1.3)*.25;
+  camera.position.x+=(mouse.x*.4-camera.position.x)*.03;
+  camera.position.y+=(-mouse.y*.25-camera.position.y)*.03;
+  camera.lookAt(0,0,0);
+  renderer.render(scene,camera);
+  requestAnimationFrame(loop);
+})();
+
+/* ---------- VK logo ---------- */
+(function(){
+  const c=document.getElementById('logo');
+  const lr=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true});lr.setSize(144,144,false);
+  const ls=new THREE.Scene();lights(ls);
+  const lc=new THREE.PerspectiveCamera(40,1,.1,50);lc.position.set(0,0,7);
+  const m=clay(0xb9644a);const G=new THREE.Group();ls.add(G);
+  const beam=(x,y,rot,len)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(.3,len,.34),m);b.position.set(x,y,0);b.rotation.z=rot;G.add(b)};
+  beam(-1.35,0,.32,2.1);beam(-.55,0,-.32,2.1);beam(.45,0,0,2.1);beam(1.05,.5,-.75,1.1);beam(1.05,-.5,.75,1.1);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(2.4,.03,8,64),new THREE.MeshBasicMaterial({color:0x8f9f80}));ring.rotation.x=1.25;ls.add(ring);
+  let sp=1;const el=c.parentElement;el.addEventListener('pointerenter',()=>sp=3);el.addEventListener('pointerleave',()=>sp=1);
+  let ph=0;(function go(){ph+=.016*sp;
+    G.rotation.y=Math.sin(ph*.8)*.8;G.scale.setScalar(1+Math.sin(ph*1.4)*.1);ring.rotation.z=ph;
+    lr.render(ls,lc);requestAnimationFrame(go)})();
+})();
+
+/* ---------- typing ---------- */
+const roles=['Python · FastAPI · React','Scalable systems on Azure','AI agents · LLMs · RAG'];
+const el=document.getElementById('role');let ri=0,ci=0,del=false;
+(function type(){
+  const w=roles[ri];el.textContent=w.slice(0,ci);
+  if(!del&&ci<w.length){ci++;setTimeout(type,70)}
+  else if(!del){del=true;setTimeout(type,1800)}
+  else if(ci>0){ci--;setTimeout(type,35)}
+  else{del=false;ri=(ri+1)%roles.length;setTimeout(type,350)}
+})();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(n=>io.observe(n));
+</script>
+</body>
+</html>
